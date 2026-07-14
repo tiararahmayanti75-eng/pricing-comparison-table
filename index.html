@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Comparison Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="pricing-container">
+        <!-- Bagian Header & Toggle -->
+        <header class="pricing-header">
+            <h2>Our Pricing Plans</h2>
+            <p>Choose the plan that fits your needs. Scale up anytime.</p>
+            
+            <div class="toggle-container">
+                <span class="toggle-label active" id="label-monthly">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label" id="label-annually">Annually <span class="discount">Save 20%</span></span>
+            </div>
+        </header>
+
+        <!-- Grid Kartu Harga -->
+        <div class="pricing-grid">
+            
+            <!-- Paket 1: Basic -->
+            <div class="pricing-card">
+                <div class="card-header">
+                    <h3>Basic</h3>
+                    <p class="plan-desc">Perfect for getting started.</p>
+                    <div class="price-box">
+                        <span class="currency">$</span>
+                        <span class="price" id="price-basic" data-monthly="9" data-annually="7">9</span>
+                        <span class="duration" id="duration-basic">/mo</span>
+                    </div>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check-icon">✓</span> 1 Project</li>
+                    <li><span class="check-icon">✓</span> 5 GB Storage</li>
+                    <li><span class="check-icon">✓</span> Community Support</li>
+                    <li class="disabled"><span class="check-icon">✗</span> Advanced Analytics</li>
+                </ul>
+                <button class="pricing-btn">Get Started</button>
+            </div>
+
+            <!-- Paket 2: Pro (Standard / Most Popular) -->
+            <div class="pricing-card popular">
+                <div class="badge">Most Popular</div>
+                <div class="card-header">
+                    <h3>Pro</h3>
+                    <p class="plan-desc">Best for professionals and growing businesses.</p>
+                    <div class="price-box">
+                        <span class="currency">$</span>
+                        <span class="price" id="price-pro" data-monthly="29" data-annually="23">29</span>
+                        <span class="duration" id="duration-pro">/mo</span>
+                    </div>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check-icon">✓</span> 10 Projects</li>
+                    <li><span class="check-icon">✓</span> 50 GB Storage</li>
+                    <li><span class="check-icon">✓</span> Priority Email Support</li>
+                    <li><span class="check-icon">✓</span> Advanced Analytics</li>
+                </ul>
+                <button class="pricing-btn">Choose Pro</button>
+            </div>
+
+            <!-- Paket 3: Enterprise -->
+            <div class="pricing-card">
+                <div class="card-header">
+                    <h3>Enterprise</h3>
+                    <p class="plan-desc">For large teams and organizations.</p>
+                    <div class="price-box">
+                        <span class="currency">$</span>
+                        <span class="price" id="price-enterprise" data-monthly="79" data-annually="63">79</span>
+                        <span class="duration" id="duration-enterprise">/mo</span>
+                    </div>
+                </div>
+                <ul class="features-list">
+                    <li><span class="check-icon">✓</span> Unlimited Projects</li>
+                    <li><span class="check-icon">✓</span> 500 GB Storage</li>
+                    <li><span class="check-icon">✓</span> 24/7 Phone Support</li>
+                    <li><span class="check-icon">✓</span> Custom Integrations</li>
+                </ul>
+                <button class="pricing-btn">Contact Us</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
